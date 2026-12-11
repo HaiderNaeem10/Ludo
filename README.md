@@ -2,6 +2,10 @@
 
 **Ludo Arena** is a responsive, browser-based 2–4 player Ludo tabletop game built following a 6-phase Software Development Life Cycle (SDLC), complete with game research, SRS requirements, Figma UI/UX design artifacts, system architecture diagrams, Web Audio & step-by-step animations, a tactical Arena Bot AI, and an automated Node.js test suite.
 
+## Live Project
+- **Play Ludo Arena:** [ludo-arena-694.netlify.app](https://ludo-arena-694.netlify.app)
+- **GitHub repository:** [HaiderNaeem10/Ludo](https://github.com/HaiderNaeem10/Ludo)
+
 ## Key Features
 - **Onboarding & Demo Auth (`index.html`, `login.html`, `signup.html`)**: Validated signup/login with password visibility toggle plus 1-click **Play as Guest** quick demo access.
 - **Arcade Lobby Dashboard (`dashboard.html`)**:
